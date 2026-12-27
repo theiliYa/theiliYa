@@ -12,6 +12,15 @@ Hi, I'm iliYa. I'm learning programming and like making simple things. I still h
 - Interested in clean design and simple tools
 - Based in Yazd, Iran
 
+## Small Projects
+
+A few small things I've made while learning. Each one uses plain HTML, CSS and JavaScript with no dependencies.
+
+- **[To-Do List](https://github.com/theiliYa/theiliYa/tree/main/projects/todo-list)** — add, complete and filter tasks; saves them in the browser
+- **[Calculator](https://github.com/theiliYa/theiliYa/tree/main/projects/calculator)** — a basic calculator that also works with the keyboard
+- **[Pomodoro Timer](https://github.com/theiliYa/theiliYa/tree/main/projects/pomodoro-timer)** — a focus timer with work and break sessions
+- **[Palette Generator](https://github.com/theiliYa/theiliYa/tree/main/projects/palette-generator)** — makes color palettes with copyable hex codes
+
 ## Currently Learning
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
