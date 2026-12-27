@@ -1,6 +1,6 @@
 # iliYa
 
-**Developer · Yazd, Iran**
+**Yazd, Iran**
 
 I build small tools, draw sometimes, and like keeping things simple. Currently building **iliYa's Palace** — a self-hosted help desk and community hub — and working alongside **Orbit** and **EternullMC**.
 
@@ -9,7 +9,6 @@ I build small tools, draw sometimes, and like keeping things simple. Currently b
 ## About
 
 - Building **iliYa's Palace**, a help desk and community platform with accounts, notes, a public hall, private chats and an admin panel
-- Working with **[Orbit](https://orbitapp.ir/)** and **[EternullMC](https://www.eternullmc.net/)**
 - Interested in clean design, simple tools and projects that are easy to maintain
 - Based in Yazd, Iran
 
