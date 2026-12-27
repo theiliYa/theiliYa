@@ -1,6 +1,6 @@
 # iliYa
 
-**Developer · Yazd, Iran**
+**Yazd, Iran**
 
 I build small tools, draw sometimes, and like keeping things simple. Currently building **iliYa's Palace** — a self-hosted help desk and community hub.
 
