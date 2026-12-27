@@ -14,52 +14,12 @@ Hi, I'm iliYa. I'm learning programming and like making simple things. I still h
 
 ## Small Projects
 
-A few small things I've made while learning. Each one uses plain HTML, CSS and JavaScript, with no dependencies and a live demo you can try.
+A few small things I've made while learning. Each one uses plain HTML, CSS and JavaScript, with no dependencies.
 
-<div align="center">
-  <table>
-    <tr>
-      <td align="center" width="50%">
-        <a href="https://theiliya.github.io/todo-list/">
-          <img src="https://raw.githubusercontent.com/theiliYa/theiliYa/main/assets/todo-list.png" alt="To-Do List preview" width="100%" />
-        </a>
-        <br />
-        <b>To-Do List</b><br />
-        <sub>Add, complete and filter tasks — saved in the browser</sub><br /><br />
-        <a href="https://github.com/theiliYa/todo-list">Code</a> · <a href="https://theiliya.github.io/todo-list/">Live demo</a>
-      </td>
-      <td align="center" width="50%">
-        <a href="https://theiliya.github.io/calculator/">
-          <img src="https://raw.githubusercontent.com/theiliYa/theiliYa/main/assets/calculator.png" alt="Calculator preview" width="100%" />
-        </a>
-        <br />
-        <b>Calculator</b><br />
-        <sub>A basic calculator that also works with the keyboard</sub><br /><br />
-        <a href="https://github.com/theiliYa/calculator">Code</a> · <a href="https://theiliya.github.io/calculator/">Live demo</a>
-      </td>
-    </tr>
-    <tr>
-      <td align="center" width="50%">
-        <a href="https://theiliya.github.io/pomodoro-timer/">
-          <img src="https://raw.githubusercontent.com/theiliYa/theiliYa/main/assets/pomodoro-timer.png" alt="Pomodoro Timer preview" width="100%" />
-        </a>
-        <br />
-        <b>Pomodoro Timer</b><br />
-        <sub>A focus timer with work and break sessions</sub><br /><br />
-        <a href="https://github.com/theiliYa/pomodoro-timer">Code</a> · <a href="https://theiliya.github.io/pomodoro-timer/">Live demo</a>
-      </td>
-      <td align="center" width="50%">
-        <a href="https://theiliya.github.io/palette-generator/">
-          <img src="https://raw.githubusercontent.com/theiliYa/theiliYa/main/assets/palette-generator.png" alt="Palette Generator preview" width="100%" />
-        </a>
-        <br />
-        <b>Palette Generator</b><br />
-        <sub>Makes color palettes with copyable hex codes</sub><br /><br />
-        <a href="https://github.com/theiliYa/palette-generator">Code</a> · <a href="https://theiliya.github.io/palette-generator/">Live demo</a>
-      </td>
-    </tr>
-  </table>
-</div>
+- **[To-Do List](https://github.com/theiliYa/todo-list)** — add, complete and filter tasks; saves them in the browser · [Live demo](https://theiliya.github.io/todo-list/)
+- **[Calculator](https://github.com/theiliYa/calculator)** — a basic calculator that also works with the keyboard · [Live demo](https://theiliya.github.io/calculator/)
+- **[Pomodoro Timer](https://github.com/theiliYa/pomodoro-timer)** — a focus timer with work and break sessions · [Live demo](https://theiliya.github.io/pomodoro-timer/)
+- **[Palette Generator](https://github.com/theiliYa/palette-generator)** — makes color palettes with copyable hex codes · [Live demo](https://theiliya.github.io/palette-generator/)
 
 ## Currently Learning
 
