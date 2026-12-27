@@ -30,17 +30,6 @@ A few small things I've made while learning. Each one uses plain HTML, CSS and J
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 
-## GitHub Stats
-
-<div align="center">
-  <img width="100%" src="https://github-profile-summary-cards.vercel.app/api/cards/profile-details?username=theiliYa&theme=tokyonight" alt="iliYa's GitHub profile summary" />
-</div>
-
-<div align="center">
-  <img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/stats?username=theiliYa&theme=tokyonight" alt="GitHub stats" />
-  <img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=theiliYa&theme=tokyonight" alt="Most used languages" />
-</div>
-
 ## Setup
 
 <details>
