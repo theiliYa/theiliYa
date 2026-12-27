@@ -2,15 +2,27 @@
 
 **Yazd, Iran**
 
-I build small tools, draw sometimes, and like keeping things simple. Currently building **iliYa's Palace** — a self-hosted help desk and community hub.
+I build small tools, draw sometimes, and like keeping things simple.
 
 ---
 
 ## About
 
-- Building **iliYa's Palace**, a help desk and community platform with accounts, notes, a public hall, private chats and an admin panel
+- Currently building **iliYa's Palace**, a help desk and community platform with accounts, notes, a public hall, private chats and an admin panel
 - Interested in clean design, simple tools and projects that are easy to maintain
 - Based in Yazd, Iran
+
+## Projects
+
+### iliYa's Palace
+
+A warm, dark help desk and community platform: real accounts, private notes, a public chat hall, one-to-one conversations, a socials page and an admin panel.
+
+| | |
+|---|---|
+| **Stack** | Node.js · Vanilla JavaScript · CSS · JSON |
+| **Highlights** | Zero npm dependencies · Single JSON data file · Role-based accounts · Single-owner admin panel |
+| **Status** | In active development |
 
 ## Tech Stack
 
@@ -22,16 +34,6 @@ I build small tools, draw sometimes, and like keeping things simple. Currently b
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
 ![Windows 11](https://img.shields.io/badge/Windows_11-0078D4?style=flat-square&logo=windows11&logoColor=white)
-
-## Projects
-
-### iliYa's Palace
-
-A warm, dark help desk and community platform: real accounts, private notes, a public chat hall, one-to-one conversations, a socials page and an admin panel.
-
-- **Stack:** Node.js · Vanilla JavaScript · CSS · JSON
-- **Highlights:** zero npm dependencies, single JSON data file, role-based accounts, single-owner admin panel
-- **Status:** in active development
 
 ## GitHub Stats
 
@@ -77,3 +79,4 @@ A warm, dark help desk and community platform: real accounts, private notes, a p
 - **Instagram:** [@iliya.mp3](https://www.instagram.com/iliya.mp3/)
 - **Discord:** [Send a friend request](https://discord.com/users/1204043926353354857)
 - **Spotify:** [Playlists](https://open.spotify.com/user/31bklc56wnrtp76ucpdwypkstsp4)
+- **GitHub:** [@theiliYa](https://github.com/theiliYa)
