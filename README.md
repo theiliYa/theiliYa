@@ -2,14 +2,13 @@
 
 **Developer · Yazd, Iran**
 
-I build small tools, draw sometimes, and like keeping things simple. Currently building **iliYa's Palace** — a self-hosted help desk and community hub — and working alongside **Orbit** and **EternullMC**.
+I build small tools, draw sometimes, and like keeping things simple. Currently building **iliYa's Palace** — a self-hosted help desk and community hub.
 
 ---
 
 ## About
 
 - Building **iliYa's Palace**, a help desk and community platform with accounts, notes, a public hall, private chats and an admin panel
-- Working with **[Orbit](https://orbitapp.ir/)** and **[EternullMC](https://www.eternullmc.net/)**
 - Interested in clean design, simple tools and projects that are easy to maintain
 - Based in Yazd, Iran
 
@@ -33,18 +32,6 @@ A warm, dark help desk and community platform: real accounts, private notes, a p
 - **Stack:** Node.js · Vanilla JavaScript · CSS · JSON
 - **Highlights:** zero npm dependencies, single JSON data file, role-based accounts, single-owner admin panel
 - **Status:** in active development
-
-### Orbit
-
-A Persian app for spending time with friends — voice rooms, screen sharing and watching films together.
-
-[orbitapp.ir](https://orbitapp.ir/)
-
-### EternullMC
-
-A Java Minecraft server offering SMP and Practice modes.
-
-[eternullmc.net](https://www.eternullmc.net/)
 
 ## GitHub Stats
 
