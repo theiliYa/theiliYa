@@ -81,10 +81,6 @@ A few small things I've made while learning. Each one uses plain HTML, CSS and J
   <img height="150" src="https://github-profile-summary-cards.vercel.app/api/cards/most-commit-language?username=theiliYa&theme=tokyonight" alt="Most used languages" />
 </div>
 
-<div align="center">
-  <img height="170" src="https://streak-stats.demolab.com?user=theiliYa&theme=tokyonight&hide_border=true" alt="iliYa's GitHub streak" />
-</div>
-
 ## Setup
 
 <details>
