@@ -16,10 +16,10 @@ Hi, I'm iliYa. I'm learning programming and like making simple things. I still h
 
 A few small things I've made while learning. Each one uses plain HTML, CSS and JavaScript with no dependencies.
 
-- **[To-Do List](https://github.com/theiliYa/theiliYa/tree/main/projects/todo-list)** — add, complete and filter tasks; saves them in the browser
-- **[Calculator](https://github.com/theiliYa/theiliYa/tree/main/projects/calculator)** — a basic calculator that also works with the keyboard
-- **[Pomodoro Timer](https://github.com/theiliYa/theiliYa/tree/main/projects/pomodoro-timer)** — a focus timer with work and break sessions
-- **[Palette Generator](https://github.com/theiliYa/theiliYa/tree/main/projects/palette-generator)** — makes color palettes with copyable hex codes
+- **[To-Do List](https://github.com/theiliYa/todo-list)** — add, complete and filter tasks; saves them in the browser
+- **[Calculator](https://github.com/theiliYa/calculator)** — a basic calculator that also works with the keyboard
+- **[Pomodoro Timer](https://github.com/theiliYa/pomodoro-timer)** — a focus timer with work and break sessions
+- **[Palette Generator](https://github.com/theiliYa/palette-generator)** — makes color palettes with copyable hex codes
 
 ## Currently Learning
 
