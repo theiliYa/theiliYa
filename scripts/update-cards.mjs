@@ -15,12 +15,7 @@ const API = "https://api.github.com";
 const ROOT = path.resolve(path.dirname(fileURLToPath(import.meta.url)), "..");
 const ASSETS = path.join(ROOT, "assets");
 
-const PIN_ORDER = [
-  "todo-list",
-  "calculator",
-  "pomodoro-timer",
-  "palette-generator",
-];
+const PIN_ORDER = ["todo-list", "calculator"];
 
 const COLORS = {
   bg: "#f5f4fb",
