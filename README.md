@@ -25,6 +25,12 @@ I'm learning web development, one small step at a time. 🇮🇷
 
 More small projects: [Pomodoro Timer](https://github.com/theiliYa/pomodoro-timer) · [Palette Generator](https://github.com/theiliYa/palette-generator)
 
+#### Minecraft Projects
+
+- **[WarmWelcome](https://github.com/theiliYa/warm-welcome)** — a small Paper plugin with configurable join, quit and first-join messages
+- **[AutoSmelt](https://github.com/theiliYa/auto-smelt)** — a small Paper plugin that makes ores drop their smelted result when mined
+- **[MOTD Maker](https://github.com/theiliYa/motd-maker)** — a tiny web tool to write and preview Minecraft server messages · [Live demo](https://theiliya.github.io/motd-maker/)
+
 ## Setup
 
 <details>
