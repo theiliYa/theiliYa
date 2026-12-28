@@ -7,7 +7,7 @@
         <path d="M2.5 12.8A1.7 1.7 0 0 1 4.2 11.1H13" />
       </g>
     <text x="24" y="14" font-size="14" fill="#6f7189">Public Repos</text>
-    <text x="286" y="14" font-size="14" font-weight="700" fill="#33354a" text-anchor="end">5</text>
+    <text x="286" y="14" font-size="14" font-weight="700" fill="#33354a" text-anchor="end">9</text>
   </g>
   <g transform="translate(24, 75)">
     <g fill="#6c63ff">
@@ -17,7 +17,7 @@
         <rect x="9.5" y="9.5" width="5" height="5" rx="1.2" />
       </g>
     <text x="24" y="14" font-size="14" fill="#6f7189">Contributions (last year)</text>
-    <text x="286" y="14" font-size="14" font-weight="700" fill="#33354a" text-anchor="end">30</text>
+    <text x="286" y="14" font-size="14" font-weight="700" fill="#33354a" text-anchor="end">103</text>
   </g>
   <g transform="translate(24, 105)">
     <path d="M8 1l2.05 4.15 4.58.67-3.31 3.23.78 4.56L8 11.46l-4.1 2.15.78-4.56L1.37 5.82l4.58-.67L8 1z" fill="#6c63ff" />
@@ -31,7 +31,7 @@
         <path d="M9.2 2.6L6.8 13.4" />
       </g>
     <text x="24" y="14" font-size="14" fill="#6f7189">Languages</text>
-    <text x="286" y="14" font-size="14" font-weight="700" fill="#33354a" text-anchor="end">3</text>
+    <text x="286" y="14" font-size="14" font-weight="700" fill="#33354a" text-anchor="end">4</text>
   </g>
   <circle cx="377" cy="104" r="40" fill="#6c63ff" fill-opacity="0.10" />
   <text x="377" y="112" text-anchor="middle" font-family="'Cascadia Code', Consolas, monospace" font-size="22" font-weight="700" fill="#6c63ff">&lt;/&gt;</text>
