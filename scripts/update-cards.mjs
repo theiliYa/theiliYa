@@ -46,7 +46,7 @@ const FONT = "'Segoe UI', Ubuntu, Sans-Serif, sans-serif";
 
 const CARD_WIDTH = 430;
 const CARD_HEIGHT = 180;
-const PIN_WIDTH = 420;
+const PIN_WIDTH = 400;
 const PIN_HEIGHT = 128;
 
 async function github(url, options = {}) {
@@ -253,7 +253,7 @@ function wrapText(text, maxChars, maxLines) {
 }
 
 function pinCard(repo) {
-  const lines = wrapText(repo.description, 56, 2);
+  const lines = wrapText(repo.description, 52, 2);
   const language = repo.language || "Code";
   const langColor = LANG_COLORS[language] || COLORS.accent;
 
@@ -262,7 +262,7 @@ function pinCard(repo) {
     .join("\n");
 
   const demo = repo.homepage
-    ? `  <text x="398" y="107" text-anchor="end" font-size="12.5" font-weight="600" fill="${COLORS.accent}">Live demo ↗</text>\n`
+    ? `  <text x="378" y="107" text-anchor="end" font-size="12.5" font-weight="600" fill="${COLORS.accent}">Live demo ↗</text>\n`
     : "";
 
   return `<svg xmlns="http://www.w3.org/2000/svg" width="${PIN_WIDTH}" height="${PIN_HEIGHT}" viewBox="0 0 ${PIN_WIDTH} ${PIN_HEIGHT}" font-family="${FONT}">
