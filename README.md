@@ -23,19 +23,9 @@ I'm learning web development, one small step at a time. 🇮🇷
 
 #### Top Repositories
 
-<a href="https://github.com/theiliYa/todo-list">
-  <img align="center" src="https://raw.githubusercontent.com/theiliYa/theiliYa/main/assets/pin-todo-list.svg" alt="todo-list" />
-</a>
-<a href="https://github.com/theiliYa/calculator">
-  <img align="center" src="https://raw.githubusercontent.com/theiliYa/theiliYa/main/assets/pin-calculator.svg" alt="calculator" />
-</a>
-<br />
-<a href="https://github.com/theiliYa/pomodoro-timer">
-  <img align="center" src="https://raw.githubusercontent.com/theiliYa/theiliYa/main/assets/pin-pomodoro-timer.svg" alt="pomodoro-timer" />
-</a>
-<a href="https://github.com/theiliYa/palette-generator">
-  <img align="center" src="https://raw.githubusercontent.com/theiliYa/theiliYa/main/assets/pin-palette-generator.svg" alt="palette-generator" />
-</a>
+| <a href="https://github.com/theiliYa/todo-list"><img align="center" src="https://raw.githubusercontent.com/theiliYa/theiliYa/main/assets/pin-todo-list.svg" alt="todo-list" /></a> | <a href="https://github.com/theiliYa/calculator"><img align="center" src="https://raw.githubusercontent.com/theiliYa/theiliYa/main/assets/pin-calculator.svg" alt="calculator" /></a> |
+| ------------- | ------------- |
+| <a href="https://github.com/theiliYa/pomodoro-timer"><img align="center" src="https://raw.githubusercontent.com/theiliYa/theiliYa/main/assets/pin-pomodoro-timer.svg" alt="pomodoro-timer" /></a> | <a href="https://github.com/theiliYa/palette-generator"><img align="center" src="https://raw.githubusercontent.com/theiliYa/theiliYa/main/assets/pin-palette-generator.svg" alt="palette-generator" /></a> |
 
 <br />
 <br />
