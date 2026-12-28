@@ -74,6 +74,7 @@ More small projects: [Pomodoro Timer](https://github.com/theiliYa/pomodoro-timer
   <a href="https://www.instagram.com/iliya.mp3/"><img src="https://img.shields.io/badge/Instagram-@iliya.mp3-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" /></a>
   <a href="https://discord.com/users/1204043926353354857"><img src="https://img.shields.io/badge/Discord-Say%20hi-5865F2?style=flat-square&logo=discord&logoColor=white" alt="Discord" /></a>
   <a href="https://open.spotify.com/user/31bklc56wnrtp76ucpdwypkstsp4"><img src="https://img.shields.io/badge/Spotify-Playlists-1DB954?style=flat-square&logo=spotify&logoColor=white" alt="Spotify" /></a>
+  <a href="https://steamcommunity.com/profiles/76561199735515965/"><img src="https://img.shields.io/badge/Steam-iliYa-1b2838?style=flat-square&logo=steam&logoColor=white" alt="Steam" /></a>
   <a href="https://github.com/theiliYa"><img src="https://img.shields.io/badge/GitHub-@theiliYa-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub" /></a>
 </p>
 
@@ -82,6 +83,9 @@ More small projects: [Pomodoro Timer](https://github.com/theiliYa/pomodoro-timer
 
 <a href="https://github.com/theiliYa">
   <img align="right" alt="iliYa | GitHub" width="21px" src="https://raw.githubusercontent.com/theiliYa/theiliYa/main/assets/github.svg" />
+</a>
+<a href="https://steamcommunity.com/profiles/76561199735515965/">
+  <img align="right" alt="iliYa | Steam" width="21px" src="https://raw.githubusercontent.com/theiliYa/theiliYa/main/assets/steam.svg" />
 </a>
 <a href="https://open.spotify.com/user/31bklc56wnrtp76ucpdwypkstsp4">
   <img align="right" alt="iliYa | Spotify" width="21px" src="https://raw.githubusercontent.com/theiliYa/theiliYa/main/assets/spotify.svg" />
