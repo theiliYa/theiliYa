@@ -31,6 +31,10 @@ More small projects: [Pomodoro Timer](https://github.com/theiliYa/pomodoro-timer
 - **[AutoSmelt](https://github.com/theiliYa/auto-smelt)** — a small Paper plugin that makes ores drop their smelted result when mined
 - **[MOTD Maker](https://github.com/theiliYa/motd-maker)** — a tiny web tool to write and preview Minecraft server messages · [Live demo](https://theiliya.github.io/motd-maker/)
 
+#### Discord Bot
+
+- **[discord-bot](https://github.com/theiliYa/discord-bot)** — a small Discord bot with slash commands (`/ping`, `/hello`, `/roll`, `/coinflip`, `/serverinfo`), built with Node.js and discord.js
+
 ## Setup
 
 <details>
