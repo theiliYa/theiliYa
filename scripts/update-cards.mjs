@@ -1,7 +1,3 @@
-// Generates the SVG cards used in the profile README.
-// Run locally with a GitHub token:  GITHUB_TOKEN=... node scripts/update-cards.mjs
-// In GitHub Actions, GITHUB_TOKEN is provided automatically.
-
 import fs from "node:fs";
 import path from "node:path";
 import { fileURLToPath } from "node:url";

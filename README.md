@@ -1,4 +1,4 @@
-<p align="center"><a href="https://github.com/theiliYa"><img width="80%" alt="Hello, I'm iliYa. I like making simple things!" src="https://raw.githubusercontent.com/theiliYa/theiliYa/main/assets/header.png" /></a></p>
+<p align="center"><a href="https://github.com/theiliYa"><img width="80%" alt="Hello, I'm iliYa" src="https://raw.githubusercontent.com/theiliYa/theiliYa/main/assets/header.png" /></a></p>
 
 <br />
 
