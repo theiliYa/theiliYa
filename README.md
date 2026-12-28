@@ -13,14 +13,6 @@
 
 <code><img height="20" alt="html" src="https://raw.githubusercontent.com/github/explore/main/topics/html/html.png"></code> <code><img height="20" alt="css" src="https://raw.githubusercontent.com/github/explore/main/topics/css/css.png"></code> <code><img height="20" alt="javascript" src="https://raw.githubusercontent.com/github/explore/main/topics/javascript/javascript.png"></code> <code><img height="20" alt="nodejs" src="https://raw.githubusercontent.com/github/explore/main/topics/nodejs/nodejs.png"></code> <code><img height="20" alt="git" src="https://raw.githubusercontent.com/github/explore/main/topics/git/git.png"></code> <code><img height="20" alt="github" src="https://raw.githubusercontent.com/github/explore/main/topics/github/github.png"></code>
 
-| <a href="https://github.com/theiliYa"><img align="center" src="https://raw.githubusercontent.com/theiliYa/theiliYa/main/assets/stats.svg" alt="iliYa's GitHub stats" /></a> | <a href="https://github.com/theiliYa"><img align="center" src="https://raw.githubusercontent.com/theiliYa/theiliYa/main/assets/top-langs.svg" alt="Most used languages" /></a> |
-| ------------- | ------------- |
-
-#### Top Repositories
-
-| <a href="https://github.com/theiliYa/todo-list"><img align="center" src="https://raw.githubusercontent.com/theiliYa/theiliYa/main/assets/pin-todo-list.svg" alt="todo-list" /></a> | <a href="https://github.com/theiliYa/calculator"><img align="center" src="https://raw.githubusercontent.com/theiliYa/theiliYa/main/assets/pin-calculator.svg" alt="calculator" /></a> |
-| ------------- | ------------- |
-
 ## Setup
 
 <details>
