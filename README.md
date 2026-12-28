@@ -2,8 +2,6 @@
 
 <br />
 
-I'm learning web development, one small step at a time. 🇮🇷
-
 **About me**
 
 -  Currently learning HTML, CSS, JavaScript and Node.js
