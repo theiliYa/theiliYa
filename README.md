@@ -23,18 +23,6 @@ I'm learning web development, one small step at a time. 🇮🇷
 | <a href="https://github.com/theiliYa/todo-list"><img align="center" src="https://raw.githubusercontent.com/theiliYa/theiliYa/main/assets/pin-todo-list.svg" alt="todo-list" /></a> | <a href="https://github.com/theiliYa/calculator"><img align="center" src="https://raw.githubusercontent.com/theiliYa/theiliYa/main/assets/pin-calculator.svg" alt="calculator" /></a> |
 | ------------- | ------------- |
 
-More small projects: [Pomodoro Timer](https://github.com/theiliYa/pomodoro-timer) · [Palette Generator](https://github.com/theiliYa/palette-generator)
-
-#### Minecraft Projects
-
-- **[WarmWelcome](https://github.com/theiliYa/warm-welcome)** — a small Paper plugin with configurable join, quit and first-join messages
-- **[AutoSmelt](https://github.com/theiliYa/auto-smelt)** — a small Paper plugin that makes ores drop their smelted result when mined
-- **[MOTD Maker](https://github.com/theiliYa/motd-maker)** — a tiny web tool to write and preview Minecraft server messages · [Live demo](https://theiliya.github.io/motd-maker/)
-
-#### Discord Bot
-
-- **[discord-bot](https://github.com/theiliYa/discord-bot)** — a small Discord bot with slash commands (`/ping`, `/hello`, `/roll`, `/coinflip`, `/serverinfo`), built with Node.js and discord.js
-
 ## Setup
 
 <details>
@@ -49,12 +37,11 @@ More small projects: [Pomodoro Timer](https://github.com/theiliYa/pomodoro-timer
 | CPU | AMD Ryzen 5 5600G |
 | GPU | NVIDIA GeForce RTX 3070 OC · 12 GB |
 | Memory | 32 GB DDR5 |
-| Motherboard | MSI MAG B650 Tomahawk WiFi |
+| Motherboard | MSI MAG B650 |
 | Storage | 1 TB NVMe SSD |
 | Power supply | Green 600W |
 | Case | Lian Li Lancool 216 |
 | OS | Windows 11 |
-| Browser | Chrome |
 
 **Gear**
 
@@ -62,8 +49,8 @@ More small projects: [Pomodoro Timer](https://github.com/theiliYa/pomodoro-timer
 |--------|-------|
 | Monitor | Samsung Odyssey G5 |
 | Keyboard | Redragon K552 Kumara |
-| Mouse | DeathAdder Essential |
-| Headset | HyperX Cloud III |
+| Mouse | Bloody A90 |
+| Headset | Razer Blackshark V2 |
 
 </details>
 
