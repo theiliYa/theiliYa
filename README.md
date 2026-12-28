@@ -6,15 +6,12 @@ I'm learning web development, one small step at a time. 🇮🇷
 
 **About me**
 
-- 🌱 Currently learning HTML, CSS, JavaScript and Node.js
+-  Currently learning HTML, CSS, JavaScript and Node.js
 
-- 🛠️ Making small projects and sharing them here — each one has a live demo
+-  Making small projects and sharing them here — each one has a live demo
 
-- 🎨 I like clean design, simple tools and quiet corners of the internet
+-  I like clean design, simple tools and quiet corners of the internet
 
-- 📍 Based in Yazd, Iran
-
-- 💬 Say hi or ask a question [here](https://github.com/theiliYa/theiliYa/issues)
 
 <code><img height="20" alt="html" src="https://raw.githubusercontent.com/github/explore/main/topics/html/html.png"></code> <code><img height="20" alt="css" src="https://raw.githubusercontent.com/github/explore/main/topics/css/css.png"></code> <code><img height="20" alt="javascript" src="https://raw.githubusercontent.com/github/explore/main/topics/javascript/javascript.png"></code> <code><img height="20" alt="nodejs" src="https://raw.githubusercontent.com/github/explore/main/topics/nodejs/nodejs.png"></code> <code><img height="20" alt="git" src="https://raw.githubusercontent.com/github/explore/main/topics/git/git.png"></code> <code><img height="20" alt="github" src="https://raw.githubusercontent.com/github/explore/main/topics/github/github.png"></code>
 
